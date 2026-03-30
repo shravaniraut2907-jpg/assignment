@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<head>
+    <title>Assignment Upload Page (Static)</title><style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #74ebd5, #9face6);
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 500px;
+        margin: 50px auto;
+         background: linear-gradient(to bottom, #33ccff 0%, #ffccff 100%);
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    label {
+        font-weight: bold;
+        display: block;
+        margin-top: 15px;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 6px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+
+    textarea {
+        resize: vertical;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 12px;
+        margin-top: 18px;
+        background: linear-gradient(to left, #66ffff 0%, #ff99cc 100%);
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.4s;
+    }
+
+    .btn:hover {
+        background-color: #45a049;
+    }
+
+    .footer {
+        text-align: center;
+        margin-top: 10px;
+        font-size: 12px;
+        color: #666;
+    }
+</style>
+
+</head><body><div class="container">
+    <h2>Assignment Upload Form</h2>
+
+    <form>
+        <label for="name">Student Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="roll">Roll Number:</label>
+        <input type="text" id="roll" name="roll" placeholder="Enter roll number" required>
+
+        <label for="class">Class / Course:</label>
+        <input type="text" id="class" name="class" placeholder="Enter class or course">
+
+        <label for="subject">Subject:</label>
+        <select id="subject" name="subject">
+            <option value="">Select Subject</option>
+            <option>Mathematics</option>
+            <option>Science</option>
+            <option>English</option>
+            <option>Computer</option>
+            <option>Other</option>
+        </select>
+
+        <label for="title">Assignment Title:</label>
+        <input type="text" id="title" name="title" placeholder="Enter assignment title">
+
+        <label for="file">Upload Assignment File:</label>
+        <input type="file" id="file" name="file">
+
+        <label for="date">Submission Date:</label>
+        <input type="date" id="date" name="date">
+
+        <label for="comments">Comments:</label>
+        <textarea id="comments" name="comments" rows="3" placeholder="Write comments (optional)"></textarea>
+
+        <button type="submit" class="btn">Submit Assignment</button>
+    </form>
+
+    <div class="footer">
+         Assignment Upload Page Design(static)
+    </div>
+</div>
+
+</body>
+</html>
